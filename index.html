@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Aaryan Singh — AI developer. B.Tech CSE '28 at Gautam Buddha University, building practical AI and full-stack products with Python, PyTorch, React and FastAPI.">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aaryan Singh — AI Developer">
+<meta property="og:description" content="B.Tech CSE '28 at Gautam Buddha University, building practical AI and full-stack products — Memory-Saathi, Reva, a face-recognition attendance system and a GNN trading-signal model.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aaryan Singh — AI Developer">
+<meta name="twitter:description" content="Practical AI and full-stack products with Python, PyTorch, React and FastAPI. Known by the work, not the face.">
+<meta name="theme-color" content="#050505">
+<title>Aaryan Singh — AI Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#work">Skip to projects</a>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo magnetic" href="#top">Aaryan Singh<sup>®</sup></a>
+    <span class="avail"><span class="dot"></span> Open to AI/ML opportunities</span>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#work">Work</a>
+      <a href="#playground">Playground</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#github">GitHub</a>
+      <a href="#journey">Journey</a>
+      <a href="#notes">Notes</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="gl-fallback" id="glFallback" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-top reveal">
+      <span class="kicker">Portfolio — Greater Noida, India</span>
+      <span class="kicker" style="color:var(--faint)">B.Tech CSE '28 · GBU</span>
+    </div>
+    <h1>
+      <span class="display h-line h-solid reveal">Aaryan Singh</span>
+      <span class="display h-line h-outline reveal"><span class="slash">/</span>AI Developer</span>
+    </h1>
+    <div class="hero-sub reveal">
+      <p>I build <b>practical AI and full-stack products</b> — a cognitive-care platform, a voice-first personal AI assistant, face-recognition campus systems and a GNN trading-signal model. <b>Known by the work, not the face.</b></p>
+      <div class="cta-row">
+        <a class="btn primary magnetic" href="#work">See the work ↓</a>
+        <a class="btn magnetic" href="https://github.com/aaryansingh1618" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn magnetic" href="#resume">Resume ↓</a>
+      </div>
+    </div>
+    <div class="hero-meta reveal">
+      <span>Stack — <b>Python · PyTorch · React · FastAPI</b></span>
+      <span>Focus — <b>LLMs · RAG · Applied ML</b></span>
+      <span><b>Smart India Hackathon</b> Team Lead</span>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">Scroll</div>
+</header>
+
+<div class="marquee-wrap" aria-hidden="true"><div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div></div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">01 — Selected Work</div>
+        <h2 class="display">The <span class="outline">Work</span></h2>
+      </div>
+      <p>Five projects across AI/ML, full-stack development and computer vision. Hover to preview each product interface, tap any project for its full case study.</p>
+    </div>
+    <div class="toolbar" id="projFilters">
+      <button class="chip on" data-proj-filter="all">All Projects</button>
+      <button class="chip" data-proj-filter="aiml">AI / ML</button>
+      <button class="chip" data-proj-filter="fullstack">Full-Stack</button>
+      <button class="chip" data-proj-filter="cv">Computer Vision</button>
+    </div>
+    <div class="skill-banner" id="skillBanner" hidden><span id="skillBannerText"></span><button type="button" id="skillReset">Show all projects ✕</button></div>
+    <div class="work-list" id="workList"></div>
+    <div class="empty-msg" id="workEmpty">No listed project uses that skill yet.</div>
+  </div>
+</section>
+
+
+<section id="playground" class="playground">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">02 — Playground</div>
+        <h2 class="display">Try the <span class="outline">Ideas</span></h2>
+      </div>
+      <p>Three small, playable demos of the thinking behind the projects. Everything runs in your browser.</p>
+    </div>
+    <div class="pg-tabs reveal" role="tablist" aria-label="Playground demos">
+      <button class="chip on" data-pg="rag" role="tab" aria-selected="true">RAG Q&amp;A</button>
+      <button class="chip" data-pg="gnn" role="tab" aria-selected="false">GNN Graph</button>
+      <button class="chip" data-pg="voice" role="tab" aria-selected="false">Reva Voice Wave</button>
+    </div>
+
+    <div class="pg-panel on reveal" id="pg-rag">
+      <span class="pg-demo-tag">Demo · answers from facts on this page</span>
+      <h3>Ask about the work</h3>
+      <p>A miniature retrieval demo: your question is matched against facts about Aaryan's projects, and the sources it pulled from are shown — the same retrieve-then-answer idea behind RAG systems. No live model is running.</p>
+      <div class="pg-qs" id="ragQs"></div>
+      <div class="rag-out" id="ragOut" aria-live="polite">
+        <div class="q">Pick a question above — or ask your own below.</div>
+        <p class="a">Try asking about Memory-Saathi, Reva, the attendance system, Contagion Alpha, skills or education.</p>
+      </div>
+      <form class="rag-ask" id="ragForm">
+        <input type="text" id="ragInput" placeholder="e.g. What did he build with PyTorch?" aria-label="Ask a question about Aaryan's projects">
+        <button class="btn primary" type="submit">Retrieve &amp; answer</button>
+      </form>
+    </div>
+
+    <div class="pg-panel" id="pg-gnn">
+      <span class="pg-demo-tag">Demo · illustrative graph, not live market data</span>
+      <h3>Contagion, visualised</h3>
+      <p>Contagion Alpha models S&amp;P 500 stocks as a graph, so a move in one company can inform signals for its neighbours. Tap or hover any node to see its connections and demo signal.</p>
+      <div class="gnn-wrap">
+        <canvas id="gnnCanvas" width="640" height="440" aria-label="Interactive graph of connected market sectors"></canvas>
+        <div class="gnn-info" id="gnnInfo" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="pg-panel" id="pg-voice">
+      <span class="pg-demo-tag">Demo · visualiser only, nothing is recorded</span>
+      <h3>Reva, listening</h3>
+      <p>Reva is voice-first and memory-first, running on a local LLM. This is the waveform idea behind it — tap a sample command and watch it respond.</p>
+      <div class="voice-stage">
+        <div class="voice-bars" id="voiceBars" aria-hidden="true"></div>
+        <div class="voice-transcript" id="voiceText">Tap a command below to see Reva respond.</div>
+        <div class="voice-cmds" id="voiceCmds"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">03 — About</div>
+        <h2 class="display">Built, <span class="outline">not claimed</span></h2>
+      </div>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="lede">AI that leaves the notebook and <em>reaches real users</em> — dashboards people actually use, APIs that hold up, models evaluated honestly.</p>
+        <p>I'm a <b>B.Tech Computer Science student at Gautam Buddha University (2024–2028)</b> who learns by building. My work sits where machine learning meets product.</p>
+        <p>So far that means a <b>cognitive-care platform for dementia support</b>, <b>Reva</b> — a voice-first, memory-first personal AI assistant — a <b>face-recognition attendance system</b> for my university hostel, and a <b>graph neural network</b> that generates trading signals from S&amp;P 500 data.</p>
+        <p>I've also <b>led a cross-functional Smart India Hackathon team</b>, which taught me the other half of shipping: user research, dividing work, and presenting a working prototype under pressure.</p>
+      </div>
+      <div class="fact-card reveal">
+        <div class="fact"><span>University</span><b>Gautam Buddha University</b></div>
+        <div class="fact"><span>Degree</span><b>B.Tech CSE · 2024–2028</b></div>
+        <div class="fact"><span>Location</span><b>Greater Noida, India</b></div>
+        <div class="fact"><span>Focus</span><b>LLMs · RAG · Applied ML</b></div>
+        <div class="fact"><span>Languages</span><b>Hindi · English</b></div>
+      </div>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><div class="num"><span data-count="5">0</span></div><div class="lbl">Projects built &amp; shipped</div></div>
+      <div class="stat"><div class="num"><span data-count="23">0</span></div><div class="lbl">Skills, frameworks &amp; tools</div></div>
+      <div class="stat"><div class="num">SIH</div><div class="lbl">Smart India Hackathon Team Lead</div></div>
+      <div class="stat"><div class="num">2028</div><div class="lbl">B.Tech CSE graduation year</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">04 — Skills</div>
+        <h2 class="display">The <span class="outline">Toolkit</span></h2>
+      </div>
+      <p>Tap any skill to see the projects that prove it — or filter and search.</p>
+    </div>
+    <div class="toolbar" id="skillFilters">
+      <button class="chip on" data-skill-filter="all">All</button>
+      <button class="chip" data-skill-filter="languages">Languages</button>
+      <button class="chip" data-skill-filter="frameworks">Frameworks</button>
+      <button class="chip" data-skill-filter="aiml">AI / ML</button>
+      <button class="chip" data-skill-filter="tools">Databases &amp; Tools</button>
+      <input class="search" id="skillSearch" type="text" placeholder="Search a skill…" aria-label="Search skills">
+    </div>
+    <div class="skill-grid" id="skillGrid">
+      <div class="skill-group reveal" data-group="languages">
+        <h3><span class="idx">01</span>Languages</h3>
+        <div class="pills"><span class="pill">Python</span><span class="pill">C++</span><span class="pill">JavaScript</span><span class="pill">TypeScript</span><span class="pill">SQL</span></div>
+      </div>
+      <div class="skill-group reveal" data-group="frameworks">
+        <h3><span class="idx">02</span>Frameworks &amp; Libraries</h3>
+        <div class="pills"><span class="pill">React</span><span class="pill">Express</span><span class="pill">FastAPI</span><span class="pill">Streamlit</span><span class="pill">OpenCV</span><span class="pill">Pandas</span><span class="pill">NumPy</span></div>
+      </div>
+      <div class="skill-group reveal" data-group="aiml">
+        <h3><span class="idx">03</span>AI / ML</h3>
+        <div class="pills"><span class="pill">PyTorch</span><span class="pill">PyTorch Geometric (GNNs)</span><span class="pill">Large Language Models</span><span class="pill">Retrieval-Augmented Generation</span><span class="pill">Gemini AI</span><span class="pill">Machine Learning</span></div>
+      </div>
+      <div class="skill-group reveal" data-group="tools">
+        <h3><span class="idx">04</span>Databases &amp; Tools</h3>
+        <div class="pills"><span class="pill">MySQL</span><span class="pill">Prisma</span><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span></div>
+      </div>
+    </div>
+    <div class="empty-msg" id="skillEmpty">No skill matches that search yet — try “Python”, “React” or “PyTorch”.</div>
+  </div>
+</section>
+
+
+<section id="github" class="github-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">05 — GitHub, Live</div>
+        <h2 class="display">Code in <span class="outline">Public</span></h2>
+      </div>
+      <p>Public repositories pulled straight from the GitHub API when this section loads — names, languages, stars and last updates exactly as GitHub reports them.</p>
+    </div>
+    <div class="gh-status reveal">
+      <span id="ghStatusText">Loading public repositories…</span>
+      <span class="mono">github.com/aaryansingh1618</span>
+    </div>
+    <div class="gh-grid" id="ghGrid" aria-live="polite">
+      <div class="gh-skel">Fetching from GitHub…</div>
+      <div class="gh-skel">Fetching from GitHub…</div>
+    </div>
+    <p class="gh-note">The Hostel Attendance System repository is private, so it does not appear here — its case study is in the Work section above.</p>
+  </div>
+</section>
+
+<section id="journey" class="journey">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">06 — Journey</div>
+        <h2 class="display">The <span class="outline">Journey</span></h2>
+      </div>
+    </div>
+    <div class="tl">
+      <div class="tl-row reveal">
+        <div class="tl-when">Aug 2024</div>
+        <div class="tl-body">
+          <span class="tl-tag">Education</span>
+          <h3>B.Tech CSE begins</h3>
+          <div class="where">Gautam Buddha University · Greater Noida, Uttar Pradesh</div>
+          <p>Started the B.Tech in Computer Science &amp; Engineering — and started learning by building, not just by syllabus.</p>
+          <div class="course-pills">
+            <span class="pill">Data Structures &amp; Algorithms</span>
+            <span class="pill">Database Management Systems</span>
+            <span class="pill">Machine Learning</span>
+            <span class="pill">Web Development</span>
+            <span class="pill">Object-Oriented Programming</span>
+          </div>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">Sep — Oct 2025</div>
+        <div class="tl-body">
+          <span class="tl-tag">Leadership · SIH</span>
+          <h3>Team Lead — Smart India Hackathon</h3>
+          <div class="where">Hexera / BinitRight waste-management platform</div>
+          <p>Led a cross-functional team to build a data-driven waste-management platform with automated scheduling and training modules for waste workers, and presented the working prototype at the hackathon.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">Project</div>
+        <div class="tl-body">
+          <span class="tl-tag">AI / ML · Full-Stack</span>
+          <h3>Memory-Saathi</h3>
+          <div class="where">Cognitive care platform for dementia support</div>
+          <p>Patient and caregiver dashboards with 10 cognitive activities, spaced-repetition logic and Gemini AI features, built for a Smart India Hackathon problem statement.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">Project</div>
+        <div class="tl-body">
+          <span class="tl-tag">Computer Vision</span>
+          <h3>Hostel Attendance System</h3>
+          <div class="where">Face-recognition attendance for the GBU hostel</div>
+          <p>OpenCV face recognition with ESP32-CAM modules, a FastAPI + MySQL backend, warden authentication and PDF/Excel reports — replacing manual attendance registers.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">Nov — Dec 2025</div>
+        <div class="tl-body">
+          <span class="tl-tag">Volunteering</span>
+          <h3>Volunteer Operations Coordinator</h3>
+          <div class="where">India International Convention &amp; Expo Centre</div>
+          <p>Supported large-scale event operations and attendee management, coordinating with volunteer teams on logistics and rapid problem-solving.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">Jan 2026</div>
+        <div class="tl-body">
+          <span class="tl-tag">AI / ML · GNN</span>
+          <h3>Contagion Alpha</h3>
+          <div class="where">Graph neural network trading-signal model</div>
+          <p>A GNN over S&amp;P 500 data generating automated trading signals, evaluated with a backtesting framework (Sharpe Ratio 0.80 in backtesting) and a Streamlit dashboard.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">Project</div>
+        <div class="tl-body">
+          <span class="tl-tag">Personal AI</span>
+          <h3>Reva</h3>
+          <div class="where">Voice-first, memory-first personal AI assistant</div>
+          <p>A modular personal AI operating system built around a local LLM — talk to it instead of typing, and context persists across conversations.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">Jul 2028</div>
+        <div class="tl-body">
+          <span class="tl-tag">Expected</span>
+          <h3>B.Tech CSE graduation</h3>
+          <div class="where">Gautam Buddha University</div>
+          <p>Expected graduation year — with a portfolio of shipped AI and full-stack products already behind it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="notes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">07 — Notes</div>
+        <h2 class="display">Lessons from <span class="outline">Building</span></h2>
+      </div>
+      <p>Short notes from real project work — what each build taught, in plain words. Open any note to read it in full.</p>
+    </div>
+    <div class="notes-grid">
+      <details class="note-card reveal">
+        <summary>
+          <span class="n-num">NOTE 01 · MEMORY-SAATHI</span>
+          <h3>Designing for two people at once</h3>
+          <p class="n-teaser">A dementia-care platform has two users with opposite needs. Building Memory-Saathi taught me to serve both without compromising either.</p>
+          <span class="n-read"><span class="lbl-closed">Read the note</span><span class="lbl-open">Close the note</span><span class="arr" aria-hidden="true">→</span></span>
+        </summary>
+        <div class="note-body">
+          <p>Memory-Saathi started from a Smart India Hackathon problem statement, but the real problem only became clear while building it: <b>dementia care involves two people, not one</b>. The patient needs calm, simple screens and activities that never feel like an exam. The caregiver needs detail — progress, patterns, what was practised and what was missed.</p>
+          <p>Most tools pick one side. I built two dashboards over the same data instead: a patient view with 10 cognitive activities, and a caregiver view that follows along. The hard part was keeping both honest about the same underlying records, which is why the Express + Prisma backend got 11 test files before the interface felt finished.</p>
+          <p>The other lesson was scheduling. <b>Spaced repetition</b> — repeating recall practice when it helps most, not on a fixed timetable — turned a list of exercises into a care routine. Gemini AI features sit on top of that structure; they assist, they do not replace it.</p>
+          <p>If I rebuilt it today, I would test with real caregivers even earlier. The technology was the easy half; knowing what a family actually checks at 9 PM was the product.</p>
+          <div class="note-tags"><span>React</span><span>Express</span><span>Prisma</span><span>Gemini AI</span></div>
+        </div>
+      </details>
+      <details class="note-card reveal">
+        <summary>
+          <span class="n-num">NOTE 02 · REVA</span>
+          <h3>Voice first, memory first</h3>
+          <p class="n-teaser">Most assistants forget you between chats and live in someone else's cloud. Reva is my attempt at the opposite — and memory turned out to be a product decision, not a database.</p>
+          <span class="n-read"><span class="lbl-closed">Read the note</span><span class="lbl-open">Close the note</span><span class="arr" aria-hidden="true">→</span></span>
+        </summary>
+        <div class="note-body">
+          <p>Reva is a personal AI operating system built around a <b>local LLM</b>, with voice as the primary interface. The idea is simple: an assistant you talk to, that remembers context across conversations, and that runs close to home instead of entirely in someone else's cloud.</p>
+          <p>The surprise was that <b>memory is a product decision before it is a technical one</b>. Storing everything is easy; deciding what to keep, what to surface, and when to stay quiet is the actual design work. A memory that interrupts is worse than no memory at all.</p>
+          <p>So Reva is modular — voice, memory and reasoning are separable pieces of a Python architecture, covered by 17 test files. Modularity paid off every time one piece needed to change without breaking the rest, which, in a project that is always being rebuilt, is constantly.</p>
+          <p>The honest status: Reva is a foundation I keep building on, not a finished product. That is also the point. Personal AI should grow with the person using it.</p>
+          <div class="note-tags"><span>Python</span><span>Local LLM</span><span>Voice Systems</span><span>Memory Systems</span></div>
+        </div>
+      </details>
+      <details class="note-card reveal">
+        <summary>
+          <span class="n-num">NOTE 03 · CONTAGION ALPHA</span>
+          <h3>What a backtest taught me</h3>
+          <p class="n-teaser">Stocks do not move alone. Modelling that contagion with a graph neural network was the fun part — trusting the result was the real work.</p>
+          <span class="n-read"><span class="lbl-closed">Read the note</span><span class="lbl-open">Close the note</span><span class="arr" aria-hidden="true">→</span></span>
+        </summary>
+        <div class="note-body">
+          <p>Contagion Alpha treats S&amp;P 500 companies as nodes in a graph, so a move in one company can inform signals for its neighbours. A <b>graph neural network</b> (PyTorch Geometric) learns over those connections and generates automated trading signals, explored through a Streamlit dashboard.</p>
+          <p>The model was not the hard part. <b>Evaluation was.</b> A backtest can flatter any idea if you let it — look-ahead bias, cherry-picked periods, costs you forgot to model. Building a backtesting framework I actually trusted took more discipline than building the GNN.</p>
+          <p>The result was a <b>Sharpe Ratio of 0.80 in backtesting</b> — a backtest number, not a live-trading claim, and I present it that way everywhere. Graph structure is a strong prior, but only if the edges mean something real; random connections give you a confident model of nothing.</p>
+          <p>The lesson generalises beyond markets: a result you have tried hard to break is worth more than a chart that agrees with you.</p>
+          <div class="note-tags"><span>PyTorch Geometric</span><span>GNNs</span><span>Backtesting</span><span>Streamlit</span></div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="resume-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">08 — Resume</div>
+        <h2 class="display">One Page, <span class="outline">All Proof</span></h2>
+      </div>
+      <p>The same work, compressed to a clean resume that fits one A4 page when printed. Read it here, download it as an HTML file, or use your browser's Print → Save as PDF.</p>
+    </div>
+    <div class="resume-grid">
+      <div class="resume-pitch reveal">
+        <h3>Aaryan Singh — AI Developer</h3>
+        <p>B.Tech CSE '28 at Gautam Buddha University, building practical AI and full-stack products with Python, PyTorch, React and FastAPI.</p>
+        <ul>
+          <li><b>5 projects</b> — cognitive care, personal AI, face-recognition attendance, a GNN signal model and an SIH platform.</li>
+          <li><b>Smart India Hackathon Team Lead</b>, plus volunteer operations experience.</li>
+          <li>Education, skills, projects and contact — <b>fits one A4 page</b> when printed, nothing padded.</li>
+        </ul>
+        <div class="cta-row">
+          <button class="btn primary magnetic" type="button" id="openResumeBtn">Open resume</button>
+          <a class="btn magnetic" href="mailto:aarya.thakur.up@gmail.com">Email me ↗</a>
+        </div>
+        <p style="font-size:13.5px;margin:16px 0 0;color:var(--faint)">For a PDF: open the resume, then press Ctrl/Cmd + P and choose “Save as PDF” (A4). The download button inside saves an HTML file, not a PDF.</p>
+      </div>
+      <div class="resume-mini reveal" aria-hidden="true">
+        <div class="rm-name">Aaryan Singh</div>
+        <div class="rm-role">AI Developer · B.Tech CSE '28, GBU</div>
+        <div class="rm-line mid"></div><div class="rm-line"></div><div class="rm-line short"></div>
+        <div class="rm-head">Projects</div>
+        <div class="rm-line"></div><div class="rm-line mid"></div><div class="rm-line"></div><div class="rm-line short"></div>
+        <div class="rm-head">Skills</div>
+        <div class="rm-line mid"></div><div class="rm-line"></div>
+        <div class="rm-head">Education &amp; Leadership</div>
+        <div class="rm-line"></div><div class="rm-line short"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">09 — Contact</div>
+      <h2 class="display contact-big">Let's <span class="outline">Talk</span><span class="dot-o">.</span></h2>
+      <p style="color:var(--muted);max-width:520px;font-size:17px;margin:0">Internships, collaborations, hackathon teams or just a good conversation about AI — my inbox is open.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-cards reveal">
+        <a class="c-card" href="mailto:aarya.thakur.up@gmail.com"><span class="ic">✉</span><span><b>Email</b><span>aarya.thakur.up@gmail.com</span></span><span class="go">↗</span></a>
+        <a class="c-card" href="https://github.com/aaryansingh1618" target="_blank" rel="noopener"><span class="ic">⌥</span><span><b>GitHub</b><span>github.com/aaryansingh1618</span></span><span class="go">↗</span></a>
+        <a class="c-card" href="https://www.linkedin.com/in/aaryan-singh-194012267" target="_blank" rel="noopener"><span class="ic">in</span><span><b>LinkedIn</b><span>linkedin.com/in/aaryan-singh-194012267</span></span><span class="go">↗</span></a>
+      </div>
+      <form class="form-card reveal" id="contactForm" novalidate>
+        <h3>Send a message</h3>
+        <p>Write it here, then send it through your own email app — or copy it and paste it anywhere.</p>
+        <label for="fName">Your name</label>
+        <input type="text" id="fName" placeholder="e.g. Priya Sharma" autocomplete="name">
+        <div class="field-err" id="errName">Please add your name.</div>
+        <label for="fEmail">Your email</label>
+        <input type="email" id="fEmail" placeholder="e.g. priya@company.com" autocomplete="email">
+        <div class="field-err" id="errEmail">Please add a valid email so Aaryan can reply.</div>
+        <label for="fSubject">Subject</label>
+        <input type="text" id="fSubject" placeholder="e.g. Internship opportunity">
+        <div class="field-err" id="errSubject">Please add a subject.</div>
+        <label for="fMsg">Message</label>
+        <textarea id="fMsg" placeholder="Hi Aaryan, I saw your portfolio and…"></textarea>
+        <div class="field-err" id="errMsg">Please write a short message (at least 10 characters).</div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Send via email →</button>
+          <button class="btn" type="button" id="copyMsgBtn">Copy message</button>
+        </div>
+        <div class="form-status" id="formStatus" aria-live="polite"></div>
+        <div class="form-note">“Send via email” opens your email app addressed to aarya.thakur.up@gmail.com with everything filled in. Nothing is stored on this page.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Aaryan Singh · Greater Noida, India</span>
+    <span>
+      <a href="https://github.com/aaryansingh1618" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/aaryan-singh-194012267" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="mailto:aarya.thakur.up@gmail.com">Email</a> ·
+      <a href="#resume">Resume</a> ·
+      <a href="#notes">Notes</a> ·
+      <a href="#top">Back to top ↑</a>
+    </span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top">↑</button>
+
+<div id="preview" aria-hidden="true">
+  <div class="pv-art" id="pvArt"></div>
+  <div class="pv-big" id="pvBig">01</div>
+  <div class="pv-info"><b id="pvTitle"></b><span id="pvSub"></span></div>
+</div>
+
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalCard"></div>
+</div>
+
+
+<div class="resume-overlay" id="resumeOverlay" role="dialog" aria-modal="true" aria-labelledby="resumeTitle" hidden>
+  <div class="resume-bar">
+    <b>Resume — for a PDF, press Ctrl/Cmd + P → “Save as PDF” (A4, one page). The download button saves an HTML file.</b>
+    <div class="cta-row">
+      <button class="btn primary" type="button" id="downloadResumeBtn">Download HTML resume</button>
+      <button class="btn" type="button" id="closeResumeBtn">Close ✕</button>
+    </div>
+  </div>
+  <article class="resume-sheet" id="resumeSheet">
+    <h2 id="resumeTitle">Aaryan Singh</h2>
+    <div class="r-role">AI Developer · B.Tech CSE '28 @ Gautam Buddha University</div>
+    <div class="r-contact">Greater Noida, India ·
+      <a href="mailto:aarya.thakur.up@gmail.com">aarya.thakur.up@gmail.com</a> ·
+      <a href="https://github.com/aaryansingh1618" target="_blank" rel="noopener">github.com/aaryansingh1618</a> ·
+      <a href="https://www.linkedin.com/in/aaryan-singh-194012267" target="_blank" rel="noopener">linkedin.com/in/aaryan-singh-194012267</a>
+    </div>
+
+    <h3>Summary</h3>
+    <p>CS undergraduate building practical AI and full-stack products (LLMs, RAG, applied ML) with Python, PyTorch, React and FastAPI. Smart India Hackathon team lead.</p>
+
+    <h3>Education</h3>
+    <div class="r-item">
+      <div class="r-item-head"><b>B.Tech, Computer Science &amp; Engineering — Gautam Buddha University</b><span class="r-when">2024 — 2028 (expected)</span></div>
+      <p>Coursework: Data Structures &amp; Algorithms, DBMS, Machine Learning, Web Development, OOP.</p>
+    </div>
+
+    <h3>Projects</h3>
+    <p class="r-proj"><b>Memory-Saathi</b> — Dementia-care platform: patient/caregiver dashboards, 10 cognitive activities, spaced repetition, Gemini AI; 11 backend tests. <i>React, TypeScript, Express, Prisma</i></p>
+    <p class="r-proj"><b>Reva</b> — Voice-first, memory-first personal AI assistant on a local LLM; modular Python architecture, 17 tests. <i>Python, Local LLM</i></p>
+    <p class="r-proj"><b>Hostel Attendance System</b> — Face-recognition attendance replacing manual registers; warden auth, PDF/Excel reports (private campus system). <i>FastAPI, MySQL, OpenCV, ESP32-CAM</i></p>
+    <p class="r-proj"><b>Contagion Alpha</b> (Jan 2026) — GNN on S&amp;P 500 data generating trading signals; backtest Sharpe 0.80, Streamlit dashboard. <i>PyTorch Geometric</i></p>
+    <p class="r-proj"><b>Hexera / BinitRight</b> (SIH, Sep–Oct 2025) — Led team building waste-management platform with automated scheduling and worker training; presented prototype.</p>
+
+    <h3>Skills</h3>
+    <div class="r-skills">
+      <p><b>Languages:</b> Python, C++, JavaScript, TypeScript, SQL &nbsp;·&nbsp; <b>Frameworks:</b> React, Express, FastAPI, Streamlit, OpenCV, Pandas, NumPy</p>
+      <p><b>AI/ML:</b> PyTorch, PyTorch Geometric (GNNs), LLMs, RAG, Gemini AI, Machine Learning &nbsp;·&nbsp; <b>Tools:</b> MySQL, Prisma, Git, GitHub, VS Code</p>
+    </div>
+
+    <h3>Leadership &amp; Volunteering</h3>
+    <p class="r-proj"><b>Team Lead, Smart India Hackathon</b> (Sep–Oct 2025) — user research, data analysis, team coordination, prototype presentation.</p>
+    <p class="r-proj"><b>Volunteer Operations Coordinator</b>, India International Convention &amp; Expo Centre (Nov–Dec 2025) — event operations and attendee management.</p>
+
+    <h3>Languages</h3>
+    <p>Hindi · English</p>
+  </article>
+</div>
+
+<!-- three.js is lazy-loaded by the script below so content renders first -->
+<script src="app.js" defer></script>
+</body>
+</html>
